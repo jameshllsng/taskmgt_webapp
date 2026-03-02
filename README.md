@@ -7,6 +7,34 @@ Clean full-stack task management app with:
 - Database: PostgreSQL
 - Auth: JWT
 
+## Live Demo
+
+- Frontend: https://taskmgt-webapp.vercel.app
+- Backend API Health: https://taskmgt-backend.onrender.com/api/health
+- Backend API Base URL: https://taskmgt-backend.onrender.com/api
+
+## Product Demo (GIF)
+
+![Task Management Flow](docs/assets/taskmgt-flow.gif)
+
+## Screenshots
+
+### Auth Screen
+
+![Login Screen](docs/assets/01-login-screen.png)
+
+### Empty Dashboard
+
+![Dashboard Empty](docs/assets/02-dashboard-empty.png)
+
+### Task Created
+
+![Dashboard With Task](docs/assets/03-dashboard-with-task.png)
+
+### Completed Filter
+
+![Completed Filter](docs/assets/04-filter-completed.png)
+
 ## 1) Folder Structure
 
 ```text
@@ -98,3 +126,17 @@ Frontend runs at `http://localhost:5173` by default.
 
 - Backend: `npm run build` (TypeScript compile)
 - Frontend: `npm run build` (TypeScript compile + Vite build)
+
+## Demo Seed (Optional but Recommended)
+
+To quickly provide a ready-to-test demo account and starter tasks:
+
+1. Configure `backend/.env` with your target `DATABASE_URL`
+2. Run:
+   - `cd backend`
+   - `npm run seed`
+
+Default demo credentials (customizable via env):
+
+- Email: `demo@taskmgt.app`
+- Password: `demo123456`
